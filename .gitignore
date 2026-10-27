@@ -1,2 +1,5 @@
+# Editor settings, specific to each machine
+.vscode/
+
 # Local plans and notes, never versioned
 notes/
